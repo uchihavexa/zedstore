@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SITE_CONFIG, ROUTES } from '../../utils/constants';
+import { getAssetUrl } from '../../utils/asset';
 
 const Footer = () => {
     return (
@@ -45,11 +46,11 @@ const Footer = () => {
                 <h4>Install App</h4>
                 <p>From App Store Or Google Play</p>
                 <div className="row">
-                    <img src="/src/assets/images/pay/app.jpg" alt="App Store" />
-                    <img src="/src/assets/images/pay/play.jpg" alt="Google Play" />
+                    <img src={getAssetUrl('pay/app.jpg')} alt="App Store" />
+                    <img src={getAssetUrl('pay/play.jpg')} alt="Google Play" />
                 </div>
                 <p>Secured Payment Gateways</p>
-                <img src="/src/assets/images/pay/pay.png" alt="Payment Methods" />
+                <img src={getAssetUrl('pay/pay.png')} alt="Payment Methods" />
             </div>
 
             <div className="copyRight">

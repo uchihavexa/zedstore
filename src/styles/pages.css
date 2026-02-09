@@ -1,6 +1,6 @@
 /* Hero Section */
 #hero {
-    background-image: url('/src/assets/images/hero4.png');
+    background-image: url('../assets/images/hero4.png');
     background-size: cover;
     background-position: top 25% right 0;
     height: 90vh;
@@ -21,7 +21,7 @@
 }
 
 #hero button {
-    background-image: url('/src/assets/images/button.png');
+    background-image: url('../assets/images/button.png');
     background-color: transparent;
     color: var(--primary-color);
     border: none;

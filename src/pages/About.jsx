@@ -1,5 +1,6 @@
 import Header from '../components/layout/Header';
 import Button from '../components/ui/Button';
+import { getAssetUrl } from '../utils/asset';
 
 const About = () => {
     return (
@@ -11,7 +12,7 @@ const About = () => {
             />
 
             <section id="about_head" className="section-p1">
-                <img src="/src/assets/images/about/a6.jpg" alt="About Us" />
+                <img src={getAssetUrl('banner/b19.jpg')} alt="About Us" />
                 <div>
                     <h2>Who We Are?</h2>
                     <p>
@@ -36,27 +37,27 @@ const About = () => {
             {/* Features Section */}
             <section id="Features" className="section-p1">
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f1.png" alt="Free Shipping" />
+                    <img src={getAssetUrl('features/f1.png')} alt="Free Shipping" />
                     <h6>Free Shipping</h6>
                 </div>
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f2.png" alt="Online Order" />
+                    <img src={getAssetUrl('features/f2.png')} alt="Online Order" />
                     <h6>Online Order</h6>
                 </div>
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f3.png" alt="Save Money" />
+                    <img src={getAssetUrl('features/f3.png')} alt="Save Money" />
                     <h6>Save Money</h6>
                 </div>
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f4.png" alt="Promotions" />
+                    <img src={getAssetUrl('features/f4.png')} alt="Promotions" />
                     <h6>Promotions</h6>
                 </div>
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f5.png" alt="Happy Sale" />
+                    <img src={getAssetUrl('features/f5.png')} alt="Happy Sale" />
                     <h6>Happy Sale</h6>
                 </div>
                 <div className="fe-box">
-                    <img src="/src/assets/images/features/f6.png" alt="24/7 Support" />
+                    <img src={getAssetUrl('features/f6.png')} alt="24/7 Support" />
                     <h6>24/7 Support</h6>
                 </div>
             </section>

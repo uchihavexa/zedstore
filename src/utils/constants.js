@@ -1,3 +1,5 @@
+import { getAssetUrl } from './asset';
+
 export const ROUTES = {
     HOME: '/',
     PRODUCTS: '/products',
@@ -13,7 +15,7 @@ export const STORAGE_KEYS = {
 
 export const SITE_CONFIG = {
     NAME: 'Ecommerce',
-    LOGO: '/src/assets/images/logo.png',
+    LOGO: getAssetUrl('logo.png'),
     CONTACT: {
         ADDRESS: '563 Wellington Road, Street, San Francisco',
         PHONE: '+002 010 64 50 16 82',

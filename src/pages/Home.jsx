@@ -3,18 +3,20 @@ import ProductGrid from '../components/product/ProductGrid';
 import { useFeaturedProducts, useNewArrivals } from '../hooks/useProducts';
 import Button from '../components/ui/Button';
 import Loader from '../components/ui/Loader';
+import { getAssetUrl } from '../utils/asset';
 
 const Home = () => {
     const { products: featuredProducts, loading: loadingFeatured } = useFeaturedProducts();
     const { products: newArrivals, loading: loadingNew } = useNewArrivals();
 
+    const featureImage = (fileName) => getAssetUrl(`features/${fileName}`);
     const features = [
-        { image: '/src/assets/images/features/f1.png', title: 'Free Shipping' },
-        { image: '/src/assets/images/features/f2.png', title: 'Online Order' },
-        { image: '/src/assets/images/features/f3.png', title: 'Save Money' },
-        { image: '/src/assets/images/features/f4.png', title: 'Promotions' },
-        { image: '/src/assets/images/features/f5.png', title: 'Happy Sale' },
-        { image: '/src/assets/images/features/f6.png', title: '24/7 Support' },
+        { image: featureImage('f1.png'), title: 'Free Shipping' },
+        { image: featureImage('f2.png'), title: 'Online Order' },
+        { image: featureImage('f3.png'), title: 'Save Money' },
+        { image: featureImage('f4.png'), title: 'Promotions' },
+        { image: featureImage('f5.png'), title: 'Happy Sale' },
+        { image: featureImage('f6.png'), title: '24/7 Support' },
     ];
 
     return (

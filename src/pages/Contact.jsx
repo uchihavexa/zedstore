@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import Header from '../components/layout/Header';
 import Button from '../components/ui/Button';
+import { getAssetUrl } from '../utils/asset';
 
 const Contact = () => {
     const [formData, setFormData] = useState({
@@ -110,19 +111,19 @@ const Contact = () => {
 
                 <div className="people">
                     <div>
-                        <img src="/src/assets/images/people/1.png" alt="John Doe" />
+                        <img src={getAssetUrl('people/1.png')} alt="John Doe" />
                         <p><span>John Doe</span> Senior Marketing Manager<br />
                             Phone: +002 010 64 50 16 82<br />
                             Email: contact@example.com</p>
                     </div>
                     <div>
-                        <img src="/src/assets/images/people/2.png" alt="William Smith" />
+                        <img src={getAssetUrl('people/2.png')} alt="William Smith" />
                         <p><span>William Smith</span> Senior Marketing Manager<br />
                             Phone: +002 010 64 50 16 82<br />
                             Email: contact@example.com</p>
                     </div>
                     <div>
-                        <img src="/src/assets/images/people/3.png" alt="Emma Stone" />
+                        <img src={getAssetUrl('people/3.png')} alt="Emma Stone" />
                         <p><span>Emma Stone</span> Senior Marketing Manager<br />
                             Phone: +002 010 64 50 16 82<br />
                             Email: contact@example.com</p>

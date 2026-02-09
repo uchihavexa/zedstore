@@ -181,7 +181,7 @@ button.primary {
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-image: url('/src/assets/images/banner/b2.jpg');
+    background-image: url('../assets/images/banner/b2.jpg');
     width: 100%;
     height: 40vh;
     background-size: cover;
@@ -218,7 +218,7 @@ button.primary {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    background-image: url('/src/assets/images/banner/b17.jpg');
+    background-image: url('../assets/images/banner/b17.jpg');
     min-width: 580px;
     height: 50vh;
     background-size: cover;
@@ -251,7 +251,7 @@ button.primary {
 }
 
 #sm_bannar .bannar_box2 {
-    background-image: url('/src/assets/images/banner/b10.jpg');
+    background-image: url('../assets/images/banner/b10.jpg');
 }
 
 #bannar3 {
@@ -266,7 +266,7 @@ button.primary {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    background-image: url('/src/assets/images/banner/b7.jpg');
+    background-image: url('../assets/images/banner/b7.jpg');
     min-width: 30%;
     height: 30vh;
     background-size: cover;
@@ -288,11 +288,11 @@ button.primary {
 }
 
 #bannar3 .bannnarr_1 {
-    background-image: url('/src/assets/images/banner/b4.jpg');
+    background-image: url('../assets/images/banner/b4.jpg');
 }
 
 #bannar3 .bannnarr_2 {
-    background-image: url('/src/assets/images/banner/b18.jpg');
+    background-image: url('../assets/images/banner/b18.jpg');
 }
 
 /* Pagination */
