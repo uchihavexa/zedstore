@@ -10,6 +10,25 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var p = params.get('p');
+        if (p) {
+          params.delete('p');
+          var query = params.toString();
+          var hash = window.location.hash || '';
+          var newPath = '/' + decodeURIComponent(p);
+          if (query) {
+            newPath += '?' + query;
+          }
+          if (hash) {
+            newPath += hash;
+          }
+          window.history.replaceState(null, '', newPath);
+        }
+      })();
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

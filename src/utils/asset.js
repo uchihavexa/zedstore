@@ -1,6 +1,7 @@
 const imageModules = import.meta.glob('../assets/images/**/*', {
     eager: true,
-    as: 'url',
+    query: '?url',
+    import: 'default',
 });
 
 export const getAssetUrl = (path) => {
