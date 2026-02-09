@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+:root {
+  --primary-color: #088178;
+  --secondary-color: #041e42;
+  --accent-color: #74c0fc;
+  --text-dark: #222;
+  --text-muted: #465b52;
+  --text-light: #606060;
+  --bg-light: #e3e6f3;
+  --border-color: #cce7d0;
+  --warning-color: #ec544e;
+  --star-color: rgb(243, 181, 25);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b456b;
+  border-radius: 50px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #445760;
+}
+
+h1 {
+  font-size: 50px;
+  line-height: 56px;
+  color: var(--text-dark);
+}
+
+h2 {
+  font-size: 46px;
+  line-height: 54px;
+  color: var(--text-dark);
+}
+
+h4 {
+  font-size: 20px;
+  color: var(--text-dark);
+}
+
+h6 {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+p {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin: 15px 0 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  width: 100%;
+}
+
+.section-p1 {
+  padding: 40px 80px;
+}
+
+.section-m1 {
+  margin: 40px 0;
+}
+
+@media (max-width: 799px) {
+  .section-p1 {
+    padding: 40px 40px;
+  }
+}
+
+@media (max-width: 477px) {
+  .section-p1 {
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 38px;
+  }
+  
+  h2 {
+    font-size: 32px;
+  }
+}
