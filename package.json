@@ -163,7 +163,7 @@
   "bugs": {
     "url": "https://github.com/uchihavexa/zukostore/issues"
   },
-  "homepage": "https://uchihavexa.github.io/zukostore/",
+  "homepage": "https://uchihavexa.github.io/zedstore/",
   "devDependencies": {
     "@vitejs/plugin-react": "^5.1.3",
     "gh-pages": "^6.3.0",
